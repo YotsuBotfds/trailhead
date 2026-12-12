@@ -15,8 +15,8 @@ try:
     import numpy as np
 except ImportError as exc:
     raise SystemExit(f"ImportError: {exc}")
-if PIL.__version__ != "12.2.0":
-    raise SystemExit(f"Pillow version mismatch: {PIL.__version__}, expected 12.2.0")
+if PIL.__version__ != "13.0.0":
+    raise SystemExit(f"Pillow version mismatch: {PIL.__version__}, expected 13.0.0")
 if np.__version__ != "2.4.6":
     raise SystemExit(f"numpy version mismatch: {np.__version__}, expected 2.4.6")
 PY
